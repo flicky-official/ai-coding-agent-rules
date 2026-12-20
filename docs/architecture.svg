@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" role="img" aria-label="Loop: plan, TASK.md, agent does one milestone, commit, HANDOFF.md, review">
+  <rect x="0" y="0" width="960" height="400" rx="16" fill="#050505"/>
+  <text x="32" y="44" fill="#f5f7fa" font-size="14" letter-spacing="2">AGENT WORKFLOW LOOP</text>
+
+  <g fill="#101318" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1">
+    <rect x="32" y="90" width="130" height="70" rx="8"/>
+    <rect x="190" y="90" width="130" height="70" rx="8"/>
+    <rect x="348" y="90" width="150" height="70" rx="8" stroke="#6fe3f5" stroke-opacity="1"/>
+    <rect x="526" y="90" width="130" height="70" rx="8"/>
+    <rect x="684" y="90" width="120" height="70" rx="8"/>
+    <rect x="832" y="90" width="96" height="70" rx="8"/>
+    <rect x="348" y="270" width="150" height="70" rx="8"/>
+    <rect x="620" y="270" width="200" height="70" rx="8"/>
+  </g>
+
+  <g fill="#f5f7fa" font-size="14" text-anchor="middle">
+    <text x="97" y="130">PLAN</text>
+    <text x="255" y="130">TASK.md</text>
+    <text x="423" y="124">AGENT</text>
+    <text x="423" y="144" font-size="11">ONE MILESTONE</text>
+    <text x="591" y="130">COMMIT</text>
+    <text x="744" y="130">HANDOFF.md</text>
+    <text x="880" y="130">REVIEW</text>
+    <text x="423" y="300">STOP + REPORT</text>
+    <text x="423" y="320" font-size="11">SAME ERROR x2 / 15 CALLS</text>
+    <text x="720" y="300">ASK ONE QUESTION</text>
+    <text x="720" y="320" font-size="11">ASK-FIRST ACTION</text>
+  </g>
+
+  <g stroke="#6fe3f5" stroke-width="1.5" fill="none">
+    <path d="M162 125 H190"/>
+    <path d="M320 125 H348"/>
+    <path d="M498 125 H526"/>
+    <path d="M656 125 H684"/>
+    <path d="M804 125 H832"/>
+    <path d="M880 90 V60 H97 V90"/>
+  </g>
+  <g fill="#6fe3f5">
+    <path d="M190 125 l-6 -4 v8 z"/>
+    <path d="M348 125 l-6 -4 v8 z"/>
+    <path d="M526 125 l-6 -4 v8 z"/>
+    <path d="M684 125 l-6 -4 v8 z"/>
+    <path d="M832 125 l-6 -4 v8 z"/>
+    <path d="M97 90 l-4 -6 h8 z"/>
+  </g>
+  <text x="488" y="54" fill="#6fe3f5" font-size="11" letter-spacing="2" text-anchor="middle">NEXT MILESTONE</text>
+
+  <g stroke="#f5f7fa" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M423 160 V270"/>
+    <path d="M470 160 V215 H720 V270"/>
+  </g>
+  <g fill="#f5f7fa" fill-opacity="0.6">
+    <path d="M423 270 l-4 -6 h8 z"/>
+    <path d="M720 270 l-4 -6 h8 z"/>
+  </g>
+
+  <text x="32" y="376" fill="#f5f7fa" fill-opacity="0.6" font-size="11" letter-spacing="2">SOLID = NORMAL PATH   DASHED = FAILURE PATH</text>
+</svg>
