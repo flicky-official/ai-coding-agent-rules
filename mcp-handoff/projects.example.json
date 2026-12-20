@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "todo-api": "/srv/example/todo-api",
+    "demo-site": "/srv/example/demo-site"
+  }
+}
