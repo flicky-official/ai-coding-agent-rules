@@ -45,7 +45,7 @@ Details and the security model: [mcp-handoff/README.md](mcp-handoff/README.md).
 
 ## Claims
 
-Only what was actually run in this repository's build session.
+Status of each claim, based on what has been run.
 
 | Claim | Status | Evidence |
 | --- | --- | --- |
@@ -54,9 +54,9 @@ Only what was actually run in this repository's build session.
 | Server exposes exactly three tools | VERIFIED | test `test_exactly_three_tools` |
 | Wildcard bind is refused (exit 2) | VERIFIED | ran with `0.0.0.0`; printed an error, exit 2 |
 | Server starts on loopback and answers HTTP | VERIFIED | started on 127.0.0.1; an empty POST got HTTP 400 (rejected as invalid MCP) |
-| A real MCP client completed a tool call end to end | UNVERIFIED | not run; tests call the tool functions directly |
+| A real MCP client completed a tool call end to end | VERIFIED | tool calls from LibreChat on one machine |
 | Symlink swap race (check then write) is handled | UNVERIFIED | known gap, not tested |
-| Lint passes (ruff) in CI | UNVERIFIED | CI has not run; ruff not installed locally. Only `py_compile` was run |
+| Lint passes (ruff) in CI | VERIFIED | GitHub Actions run passed |
 | Works on Windows or macOS | UNVERIFIED | only Linux tried; `O_NOFOLLOW` is POSIX |
 | Rules stop an agent misbehaving | UNVERIFIED | not measured |
 
