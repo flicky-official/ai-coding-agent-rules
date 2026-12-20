@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+/TASK.md
+/REVIEW.md
+/HANDOFF_HISTORY.md
+projects.json
+.pytest_cache/
+.ruff_cache/
